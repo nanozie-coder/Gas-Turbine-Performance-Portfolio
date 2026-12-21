@@ -1,3 +1,3 @@
 # Dashboard previews
 
-Reserved for reviewed and authorised screenshots. Before uploading, confirm that the data are synthetic or otherwise authorised for public disclosure, and remove confidential plant, employer, operational or commercial information. No screenshots have yet been uploaded.
+Reserved for four reviewed screenshots of the entirely synthetic gas turbine case study. Check that visuals contain no confidential identifiers or unrelated employer information before upload. No screenshots have yet been uploaded. All displayed operating figures and commercial estimates are illustrative.
