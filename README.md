@@ -4,6 +4,27 @@
 
 A Power BI engineering analytics case study connecting generating-unit performance, reliability, maintenance effectiveness and thermal efficiency to management decision-making.
 
+> Independent portfolio case study using entirely synthetic or simulated operational data, as confirmed by the author. No actual employer or plant operating records are represented. Estimated recovery and fuel-cost opportunities are illustrative, not realised savings.
+
+## Executive results
+
+| Indicator | Simulated case-study result |
+|---|---:|
+| Generating units | 3 |
+| Analysis period | Jan 2024–Dec 2025 |
+| GT03 share of plant derating loss | 51.8% |
+| GT03 available capability, before → after | 89.65% → 98.29% |
+| GT03 monthly derating, before → after | 18.54 → 2.92 GWh |
+| Derating reduction | 84.2% |
+| Estimated cumulative energy recovery | 62.5 GWh |
+| Maintenance outage energy loss | 48.3 GWh |
+| Estimated net energy recovery | 14.2 GWh |
+| Estimated energy break-even | Dec 2025 |
+| Plant benchmark-based excess fuel | 4.81 million GJ |
+| Estimated plant fuel-cost opportunity | £29.8 million |
+
+**Key insight:** Simulated GT03 capability recovery and lower derating illustrate how maintenance effectiveness can be evaluated alongside thermal efficiency. GT02 represents the largest absolute estimated fuel-cost opportunity (£12.7 million), despite GT03 having the largest relative heat-rate deviation (6.63%).
+
 ## Business challenge
 
 High availability does not necessarily translate into high generation capability or efficient fuel conversion. An integrated performance framework helps management identify derating losses, evaluate maintenance interventions and prioritise fuel-efficiency opportunities.
@@ -21,7 +42,7 @@ Plant performance → Problem identification → Outage and derating analysis �
 | Maintenance Recovery & Impact | Pre/post performance and estimated energy break-even |
 | Fuel Efficiency & Cost Opportunity | Thermal efficiency and benchmark-based commercial exposure |
 
-Reviewed and authorised previews may be added to [screenshots](screenshots/README.md) after data provenance and publication rights are confirmed. See [demonstration notes](demo/README.md).
+Reviewed synthetic dashboard previews will be added to [screenshots](screenshots/README.md). See [demonstration notes](demo/README.md).
 
 ## Management insights
 
@@ -42,7 +63,7 @@ Power BI · Power Query · DAX · Dimensional modelling · Plant performance ben
 
 ## Limitations and publication boundaries
 
-Estimated energy recovery is not metered incremental generation attributable solely to maintenance. Benchmark-based fuel-cost opportunities are not audited or guaranteed realised savings. Ambient conditions, dispatch, fuel quality and equipment condition may affect performance. Detailed operational figures and visual previews are withheld pending confirmation of data provenance and publication rights. The full model and implementation remain under controlled access.
+Estimated energy recovery is not metered incremental generation attributable solely to maintenance. Benchmark-based fuel-cost opportunities are not audited or guaranteed realised savings. Ambient conditions, dispatch, fuel quality and equipment condition may affect performance. All reported figures are simulated case-study results; they do not represent actual plant performance. The full model and implementation remain under controlled access.
 
 ## Author and commercial enquiries
 
