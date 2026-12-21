@@ -42,7 +42,31 @@ Plant performance → Problem identification → Outage and derating analysis �
 | Maintenance Recovery & Impact | Pre/post performance and estimated energy break-even |
 | Fuel Efficiency & Cost Opportunity | Thermal efficiency and benchmark-based commercial exposure |
 
-Reviewed synthetic dashboard previews will be added to [screenshots](screenshots/README.md). See [demonstration notes](demo/README.md).
+### Plant Performance Overview
+
+Simulated generating-unit availability, capability, utilisation and derating losses.
+
+![Plant Performance Overview](screenshots/01_Plant_Performance_Overview.PNG)
+
+### GT03 Derating & Maintenance Analysis
+
+Outage patterns, derating trends and maintenance intervention priorities.
+
+![GT03 Derating & Maintenance Analysis](screenshots/02_GT03_Derating_Maintenance_Analysis.PNG)
+
+### GT03 Maintenance Recovery & Impact
+
+Pre/post maintenance capability, estimated energy recovery and energy break-even.
+
+![GT03 Maintenance Recovery & Impact](screenshots/03_GT03_Maintenance_Recovery_Impact.PNG)
+
+### Fuel Efficiency & Cost Opportunity
+
+Heat-rate benchmarking, excess fuel and illustrative fuel-cost opportunities, not realised savings.
+
+![Fuel Efficiency & Cost Opportunity](screenshots/04_Fuel_Efficiency_Cost_Opportunity.PNG)
+
+See [demonstration notes](demo/README.md).
 
 ## Management insights
 
